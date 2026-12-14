@@ -1,0 +1,1 @@
+Genuine structured Codex rollout export for the matching December 13, 2026 checkout session. The export is JSONL and was selected by verifying a reference to this repository path. No other sessions are included.

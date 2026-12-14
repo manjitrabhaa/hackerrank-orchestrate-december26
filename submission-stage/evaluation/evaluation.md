@@ -1,0 +1,518 @@
+# Evaluation report
+
+## Global checks
+
+- Scored requests: 500
+- Output data rows: 500
+- Header exact match: yes
+- Missing IDs: 0
+- Extra IDs: 0
+- Duplicate IDs: 0
+- Verdict counts: 456 PASS, 44 WARN, 0 FAIL
+
+## Scope and known limits
+
+> This evaluator checks structural constraints, objective arithmetic where explicit, secondary safety, fixed bookings, and priced test feasibility. It does not prove all natural-language interpretations, statistical significance, causal validity, or semantic visual understanding. Local media inspection currently checks file presence and image properties; no vision model or video decoder is configured.
+
+## Case verdicts
+
+- case_36: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_37: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_38: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_41: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_43: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_44: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_46: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_47: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_48: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_49: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_50: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_52: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_54: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_55: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_57: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_58: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_59: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_60: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_61: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_62: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_63: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_64: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_65: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_67: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_68: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_70: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_71: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_72: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_73: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_74: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_75: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_76: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_77: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_78: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_80: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_81: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_82: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_83: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_85: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_86: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_87: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_88: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_89: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_90: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_91: WARN - test timing cannot be verified from the supplied duration evidence
+- case_93: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_94: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_99: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_100: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_101: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_102: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_103: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_106: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_107: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_109: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_111: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_112: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_113: WARN - test timing cannot be verified from the supplied duration evidence
+- case_114: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_115: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_116: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_117: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_118: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_119: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_121: WARN - test timing cannot be verified from the supplied duration evidence
+- case_122: WARN - test timing cannot be verified from the supplied duration evidence
+- case_123: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_124: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_126: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_127: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_128: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_129: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_131: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_132: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_133: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_134: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_135: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_138: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_139: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_140: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_141: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_142: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_143: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_145: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_147: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_148: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_149: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_150: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_151: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_152: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_153: WARN - test timing cannot be verified from the supplied duration evidence
+- case_155: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_156: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_157: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_158: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_160: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_161: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_162: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_164: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_165: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_166: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_168: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_169: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_170: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_171: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_172: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_173: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_175: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_176: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_177: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_178: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_179: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_180: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_182: WARN - test timing cannot be verified from the supplied duration evidence
+- case_183: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_184: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_188: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_189: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_190: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_191: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_192: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_193: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_195: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_196: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_197: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_198: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_199: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_200: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_201: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_202: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_205: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_207: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_208: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_209: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_210: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_211: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_212: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_213: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_214: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_215: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_216: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_217: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_218: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_219: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_221: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_222: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_224: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_225: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_226: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_227: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_228: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_229: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_231: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_232: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_233: WARN - test timing cannot be verified from the supplied duration evidence
+- case_234: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_235: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_236: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_237: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_238: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_240: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_241: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_242: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_243: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_244: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_245: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_246: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_247: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_249: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_250: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_251: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_253: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_254: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_255: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_256: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_257: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_258: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_260: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_261: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_263: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_264: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_265: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_266: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_267: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_268: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_270: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_272: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_273: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_274: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_275: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_276: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_277: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_281: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_282: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_283: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_285: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_287: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_288: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_289: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_290: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_291: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_293: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_294: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_295: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_296: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_297: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_298: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_299: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_300: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_302: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_303: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_304: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_305: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_306: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_307: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_308: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_309: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_311: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_312: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_313: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_314: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_315: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_316: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_317: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_318: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_319: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_320: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_322: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_323: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_325: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_326: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_327: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_328: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_329: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_330: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_331: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_332: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_333: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_334: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_335: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_336: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_337: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_339: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_340: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_342: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_343: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_346: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_347: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_348: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_349: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_350: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_351: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_352: WARN - test timing cannot be verified from the supplied duration evidence
+- case_353: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_354: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_355: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_358: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_359: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_360: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_361: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_362: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_364: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_365: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_366: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_367: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_370: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_371: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_372: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_374: WARN - test timing cannot be verified from the supplied duration evidence
+- case_375: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_376: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_377: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_378: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_379: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_380: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_382: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_383: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_384: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_385: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_386: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_387: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_388: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_389: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_390: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_391: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_392: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_393: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_394: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_395: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_396: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_397: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_398: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_399: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_400: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_401: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_402: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_404: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_406: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_407: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_408: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_409: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_411: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_412: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_413: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_414: WARN - test timing cannot be verified from the supplied duration evidence
+- case_415: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_416: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_417: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_418: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_419: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_421: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_422: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_423: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_424: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_425: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_426: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_427: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_429: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_430: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_431: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_432: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_433: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_434: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_435: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_436: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_437: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_438: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_440: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_441: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_442: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_443: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_444: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_446: WARN - test timing cannot be verified from the supplied duration evidence
+- case_447: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_448: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_449: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_450: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_451: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_452: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_453: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_454: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_455: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_456: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_457: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_458: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_459: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_460: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_461: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_462: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_463: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_464: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_465: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_466: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_467: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_468: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_469: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_470: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_471: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_472: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_473: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_474: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_477: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_479: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_480: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_481: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_482: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_483: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_484: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_485: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_486: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_487: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_488: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_490: WARN - test timing cannot be verified from the supplied duration evidence
+- case_491: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_492: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_494: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_495: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_497: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_498: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_499: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_500: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_501: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_502: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_503: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_505: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_507: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_510: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_512: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_513: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_514: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_515: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_516: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_517: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_518: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_519: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_520: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_521: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_522: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_523: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_525: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_526: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_528: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_529: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_531: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_532: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_533: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_534: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_535: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_536: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_537: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_538: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_539: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_541: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_542: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_543: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_544: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_545: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_546: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_547: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_548: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_550: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_551: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_552: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_553: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_554: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_555: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_556: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_557: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_559: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_561: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_562: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_565: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_567: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_568: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_569: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_570: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_571: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_572: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_573: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_574: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_575: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_576: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_577: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_578: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_579: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_580: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_581: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_582: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_584: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_585: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_586: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_587: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_588: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_589: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_590: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_591: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_592: WARN - test timing cannot be verified from the supplied duration evidence
+- case_593: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_595: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_596: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_597: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_598: WARN - test timing cannot be verified from the supplied duration evidence
+- case_599: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_600: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_601: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_602: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_603: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_604: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_605: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_606: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_607: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_608: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_609: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_610: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_611: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_612: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_613: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_614: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_617: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_618: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_619: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_620: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_621: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_622: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_624: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_625: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_626: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_627: WARN - request asks for semantic creative inspection; local run only verifies media file properties, not scene/content meaning
+- case_628: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_629: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_631: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_632: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_634: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_635: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_638: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_639: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_640: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_641: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_642: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed
+- case_643: PASS - schema, allocation, objective, secondary, booking, and test-budget checks passed

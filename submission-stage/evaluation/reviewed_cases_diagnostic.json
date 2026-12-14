@@ -1,0 +1,1811 @@
+[
+  {
+    "request": {
+      "case_id": "case_477",
+      "campaign_id": "campaign_03",
+      "question": "Seattle has two fixed Starbucks pickup bookings and can reserve only one. Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling. Count the first paid app order per new customer after an attributed install once a participating store fulfills it. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-06-04",
+      "decision_deadline": "2026-06-06",
+      "budget_usd": "130",
+      "objective": "max_confirmed_outcomes",
+      "success_event": "first_fulfilled_attributed_app_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "seven_day_uninstall_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_568",
+        "case_id": "case_477",
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": 1,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_569",
+        "case_id": "case_477",
+        "country": "CA",
+        "region": "Vancouver",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": 0,
+        "max_spend_usd": null
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1178",
+        "scope_id": "scope_568",
+        "delivery_date": "2026-05-22",
+        "impressions": 79243,
+        "clicks": 3149,
+        "interactions": 3927,
+        "video_starts": 17699,
+        "spend_usd": 1183.49,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_1179",
+        "scope_id": "scope_568",
+        "delivery_date": "2026-05-22",
+        "impressions": 86355,
+        "clicks": 4379,
+        "interactions": 5543,
+        "video_starts": null,
+        "spend_usd": 1183.49,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_1180",
+        "scope_id": "scope_569",
+        "delivery_date": "2026-05-22",
+        "impressions": 105281,
+        "clicks": 4499,
+        "interactions": 5392,
+        "video_starts": 38390,
+        "spend_usd": 1183.49,
+        "ad_id": "ad_13"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_2461",
+          "delivery_id": "delivery_1178",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 1254,
+          "reported_on": "2026-05-25",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2462",
+          "delivery_id": "delivery_1178",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 253,
+          "reported_on": "2026-05-28",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2465",
+          "delivery_id": "delivery_1178",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 143,
+          "reported_on": "2026-06-05",
+          "settles_on": null,
+          "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include existing install, repeat customer, or refunded first order."
+        },
+        {
+          "report_id": "outcome-report_2463",
+          "delivery_id": "delivery_1179",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 770,
+          "reported_on": "2026-05-25",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2464",
+          "delivery_id": "delivery_1179",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 187,
+          "reported_on": "2026-05-28",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2466",
+          "delivery_id": "delivery_1180",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 968,
+          "reported_on": "2026-05-25",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2467",
+          "delivery_id": "delivery_1180",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 308,
+          "reported_on": "2026-05-28",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_1247",
+          "delivery_id": "delivery_1178",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 99,
+          "denominator": 1254,
+          "window_days": 7,
+          "reported_on": "2026-05-31",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1248",
+          "delivery_id": "delivery_1179",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 55,
+          "denominator": 770,
+          "window_days": 7,
+          "reported_on": "2026-05-31",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1249",
+          "delivery_id": "delivery_1180",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 66,
+          "denominator": 968,
+          "window_days": 7,
+          "reported_on": "2026-05-31",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_13",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_719",
+        "scope_id": "scope_568",
+        "ad_id": "ad_12",
+        "max_spend_usd": 116.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $116 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "limit_id": "ad-limit_720",
+        "scope_id": "scope_568",
+        "ad_id": "ad_12",
+        "max_spend_usd": 122.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-01",
+        "reported_on": "2026-06-01",
+        "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+      },
+      {
+        "limit_id": "ad-limit_721",
+        "scope_id": "scope_568",
+        "ad_id": "ad_13",
+        "max_spend_usd": 57.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $57 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      }
+    ]
+  },
+  {
+    "request": {
+      "case_id": "case_520",
+      "campaign_id": "campaign_03",
+      "question": "Starbucks needs to turn one Seattle placement booking into as many fulfilled first orders as possible. Check the booked amounts and the seven-day uninstall rate before committing. Count one first paid, fulfilled app order at a participating store per attributed new install. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-06-04",
+      "decision_deadline": "2026-06-06",
+      "budget_usd": "130",
+      "objective": "max_confirmed_outcomes",
+      "success_event": "first_fulfilled_attributed_app_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "seven_day_uninstall_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_596",
+        "case_id": "case_520",
+        "country": "US",
+        "region": "Seattle",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": 1,
+        "max_spend_usd": null
+      },
+      {
+        "scope_id": "scope_597",
+        "case_id": "case_520",
+        "country": "CA",
+        "region": "Vancouver",
+        "audience": "New iPhone customers checking the Starbucks Rewards offer",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18-24",
+        "eligible": 0,
+        "max_spend_usd": null
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1221",
+        "scope_id": "scope_596",
+        "delivery_date": "2026-04-02",
+        "impressions": 72430,
+        "clicks": 2107,
+        "interactions": 2864,
+        "video_starts": 11263,
+        "spend_usd": 811.3,
+        "ad_id": "ad_13"
+      },
+      {
+        "delivery_id": "delivery_1222",
+        "scope_id": "scope_596",
+        "delivery_date": "2026-04-02",
+        "impressions": 71629,
+        "clicks": 2990,
+        "interactions": 3564,
+        "video_starts": null,
+        "spend_usd": 811.3,
+        "ad_id": "ad_12"
+      },
+      {
+        "delivery_id": "delivery_1223",
+        "scope_id": "scope_597",
+        "delivery_date": "2026-04-02",
+        "impressions": 77304,
+        "clicks": 3110,
+        "interactions": 3650,
+        "video_starts": 24430,
+        "spend_usd": 811.3,
+        "ad_id": "ad_13"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_2554",
+          "delivery_id": "delivery_1221",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 798,
+          "reported_on": "2026-04-04",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2555",
+          "delivery_id": "delivery_1221",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 161,
+          "reported_on": "2026-04-06",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2558",
+          "delivery_id": "delivery_1221",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 91,
+          "reported_on": "2026-04-12",
+          "settles_on": null,
+          "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include existing install, repeat customer, or refunded first order."
+        },
+        {
+          "report_id": "outcome-report_2556",
+          "delivery_id": "delivery_1222",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 490,
+          "reported_on": "2026-04-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2557",
+          "delivery_id": "delivery_1222",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 119,
+          "reported_on": "2026-04-06",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2559",
+          "delivery_id": "delivery_1223",
+          "event": "attributed_new_install",
+          "stage": "funnel",
+          "count": 616,
+          "reported_on": "2026-04-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2560",
+          "delivery_id": "delivery_1223",
+          "event": "first_fulfilled_attributed_app_order",
+          "stage": "outcome",
+          "count": 196,
+          "reported_on": "2026-04-06",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_1290",
+          "delivery_id": "delivery_1221",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 63,
+          "denominator": 798,
+          "window_days": 7,
+          "reported_on": "2026-04-10",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1291",
+          "delivery_id": "delivery_1222",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 35,
+          "denominator": 490,
+          "window_days": 7,
+          "reported_on": "2026-04-09",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1292",
+          "delivery_id": "delivery_1223",
+          "metric": "seven_day_uninstall_rate",
+          "numerator": 42,
+          "denominator": 616,
+          "window_days": 7,
+          "reported_on": "2026-04-11",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      },
+      {
+        "ad_id": "ad_13",
+        "campaign_id": "campaign_03",
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "ad_source": "campaign",
+        "brand": "Starbucks"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_722",
+        "scope_id": "scope_596",
+        "ad_id": "ad_12",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $60 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "limit_id": "ad-limit_723",
+        "scope_id": "scope_596",
+        "ad_id": "ad_12",
+        "max_spend_usd": 66.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-01",
+        "reported_on": "2026-06-01",
+        "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+      },
+      {
+        "limit_id": "ad-limit_724",
+        "scope_id": "scope_596",
+        "ad_id": "ad_13",
+        "max_spend_usd": 123.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $123 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      }
+    ]
+  },
+  {
+    "request": {
+      "case_id": "case_532",
+      "campaign_id": "campaign_02",
+      "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+      "as_of": "2026-12-16",
+      "decision_deadline": "2026-12-19",
+      "budget_usd": "125",
+      "objective": "net_value",
+      "success_event": "net_fulfilled_featured_apple_unit",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "late_gift_fulfillment_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "6"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_1441",
+        "case_id": "case_532",
+        "country": "US",
+        "region": "Twin Cities",
+        "audience": "Holiday shoppers browsing Apple gifts at Target",
+        "platform": "Instagram",
+        "channel": "instagram_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 125.0
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2449",
+        "scope_id": "scope_1441",
+        "delivery_date": "2026-12-01",
+        "impressions": 100093,
+        "clicks": 2542,
+        "interactions": 3724,
+        "video_starts": null,
+        "spend_usd": 1261.56,
+        "ad_id": "ad_09"
+      },
+      {
+        "delivery_id": "delivery_2450",
+        "scope_id": "scope_1441",
+        "delivery_date": "2026-12-01",
+        "impressions": 65364,
+        "clicks": 1934,
+        "interactions": 2553,
+        "video_starts": null,
+        "spend_usd": 1261.56,
+        "ad_id": "ad_11"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_5133",
+          "delivery_id": "delivery_2449",
+          "event": "featured_units_ordered",
+          "stage": "funnel",
+          "count": 913,
+          "reported_on": "2026-12-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5134",
+          "delivery_id": "delivery_2449",
+          "event": "net_fulfilled_featured_apple_unit",
+          "stage": "outcome",
+          "count": 240,
+          "reported_on": "2026-12-06",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5135",
+          "delivery_id": "delivery_2450",
+          "event": "featured_units_ordered",
+          "stage": "funnel",
+          "count": 624,
+          "reported_on": "2026-12-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5136",
+          "delivery_id": "delivery_2450",
+          "event": "net_fulfilled_featured_apple_unit",
+          "stage": "outcome",
+          "count": 192,
+          "reported_on": "2026-12-06",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2460",
+          "delivery_id": "delivery_2449",
+          "metric": "late_gift_fulfillment_rate",
+          "numerator": 33,
+          "denominator": 913,
+          "window_days": 3,
+          "reported_on": "2026-12-06",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_2461",
+          "delivery_id": "delivery_2450",
+          "metric": "late_gift_fulfillment_rate",
+          "numerator": 24,
+          "denominator": 624,
+          "window_days": 3,
+          "reported_on": "2026-12-05",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_09",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      },
+      {
+        "ad_id": "ad_11",
+        "campaign_id": "campaign_02",
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "ad_source": "campaign",
+        "brand": "Target"
+      }
+    ],
+    "ad_limits": []
+  },
+  {
+    "request": {
+      "case_id": "case_592",
+      "campaign_id": "campaign_17",
+      "question": "Renault wants small-fleet buyers to arrive for the right electric van at a participating dealer. Recommend an A/B test of a clearer booking cue. Use the mature evidence to fund the approved rollout placements in Greater London and West Midlands up to their applicable caps. Assess a separate test slot in Greater London using the balance after those rollout allocations. A useful comparison requires at least $28 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+      "as_of": "2026-04-22",
+      "decision_deadline": "2026-04-26",
+      "budget_usd": "204",
+      "objective": "cost_per_outcome",
+      "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "dealer_no_show_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "18"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_315",
+        "case_id": "case_592",
+        "country": "GB",
+        "region": "Greater London",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 103.0
+      },
+      {
+        "scope_id": "scope_316",
+        "case_id": "case_592",
+        "country": "GB",
+        "region": "West Midlands",
+        "audience": "eligible owner-operators and small fleets",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "Android",
+        "language": "en-GB",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 78.0
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_792",
+        "scope_id": "scope_315",
+        "delivery_date": "2026-04-11",
+        "impressions": 8805,
+        "clicks": 238,
+        "interactions": 272,
+        "video_starts": null,
+        "spend_usd": 104.0,
+        "ad_id": "ad_75"
+      },
+      {
+        "delivery_id": "delivery_793",
+        "scope_id": "scope_316",
+        "delivery_date": "2026-04-11",
+        "impressions": 9215,
+        "clicks": 277,
+        "interactions": 311,
+        "video_starts": null,
+        "spend_usd": 104.0,
+        "ad_id": "ad_76"
+      },
+      {
+        "delivery_id": "delivery_794",
+        "scope_id": "scope_315",
+        "delivery_date": "2026-04-11",
+        "impressions": 9625,
+        "clicks": 316,
+        "interactions": 350,
+        "video_starts": null,
+        "spend_usd": 104.0,
+        "ad_id": "ad_76"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_1583",
+          "delivery_id": "delivery_792",
+          "event": "attended_eligible_kangoo_e_tech_test_drive",
+          "stage": "outcome",
+          "count": 23,
+          "reported_on": "2026-04-17",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1584",
+          "delivery_id": "delivery_792",
+          "event": "test_drive_booked",
+          "stage": "funnel",
+          "count": 50,
+          "reported_on": "2026-04-12",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1585",
+          "delivery_id": "delivery_793",
+          "event": "attended_eligible_kangoo_e_tech_test_drive",
+          "stage": "outcome",
+          "count": 16,
+          "reported_on": "2026-04-17",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1586",
+          "delivery_id": "delivery_793",
+          "event": "test_drive_booked",
+          "stage": "funnel",
+          "count": 46,
+          "reported_on": "2026-04-12",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1587",
+          "delivery_id": "delivery_794",
+          "event": "attended_eligible_kangoo_e_tech_test_drive",
+          "stage": "outcome",
+          "count": 30,
+          "reported_on": "2026-04-17",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1588",
+          "delivery_id": "delivery_794",
+          "event": "test_drive_booked",
+          "stage": "funnel",
+          "count": 58,
+          "reported_on": "2026-04-12",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_861",
+          "delivery_id": "delivery_792",
+          "metric": "dealer_no_show_rate",
+          "numerator": 8,
+          "denominator": 50,
+          "window_days": 6,
+          "reported_on": "2026-04-17",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_862",
+          "delivery_id": "delivery_793",
+          "metric": "dealer_no_show_rate",
+          "numerator": 7,
+          "denominator": 46,
+          "window_days": 6,
+          "reported_on": "2026-04-17",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_863",
+          "delivery_id": "delivery_794",
+          "metric": "dealer_no_show_rate",
+          "numerator": 12,
+          "denominator": 58,
+          "window_days": 6,
+          "reported_on": "2026-04-17",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_75",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      },
+      {
+        "ad_id": "ad_76",
+        "campaign_id": "campaign_17",
+        "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "ad_source": "campaign",
+        "brand": "Renault"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_51",
+        "scope_id": "scope_315",
+        "ad_id": "ad_75",
+        "max_spend_usd": 95.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-17",
+        "reported_on": "2026-04-17",
+        "reason": "Provisional clearance before the placement review."
+      },
+      {
+        "limit_id": "ad-limit_52",
+        "scope_id": "scope_315",
+        "ad_id": "ad_75",
+        "max_spend_usd": 69.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-21",
+        "reported_on": "2026-04-21",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      {
+        "limit_id": "ad-limit_53",
+        "scope_id": "scope_315",
+        "ad_id": "ad_75",
+        "max_spend_usd": 64.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-23",
+        "reported_on": "2026-04-23",
+        "reason": "Revised placement clearance after the next inventory check."
+      }
+    ]
+  },
+  {
+    "request": {
+      "case_id": "case_598",
+      "campaign_id": "campaign_07",
+      "question": "DailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+      "as_of": "2026-05-13",
+      "decision_deadline": "2026-05-15",
+      "budget_usd": "207",
+      "objective": "cost_per_outcome",
+      "success_event": "retained_eligible_stack_case_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "eligible_case_return_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_303",
+        "case_id": "case_598",
+        "country": "IN",
+        "region": "Mumbai",
+        "audience": "shoppers with compatible iPhones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 106.0
+      },
+      {
+        "scope_id": "scope_304",
+        "case_id": "case_598",
+        "country": "IN",
+        "region": "Delhi NCR",
+        "audience": "shoppers with compatible iPhones",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-IN",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 82.0
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_774",
+        "scope_id": "scope_303",
+        "delivery_date": "2026-05-02",
+        "impressions": 6655,
+        "clicks": 198,
+        "interactions": 232,
+        "video_starts": null,
+        "spend_usd": 100.0,
+        "ad_id": "ad_33"
+      },
+      {
+        "delivery_id": "delivery_775",
+        "scope_id": "scope_304",
+        "delivery_date": "2026-05-02",
+        "impressions": 7065,
+        "clicks": 237,
+        "interactions": 271,
+        "video_starts": null,
+        "spend_usd": 100.0,
+        "ad_id": "ad_34"
+      },
+      {
+        "delivery_id": "delivery_776",
+        "scope_id": "scope_303",
+        "delivery_date": "2026-05-02",
+        "impressions": 7475,
+        "clicks": 276,
+        "interactions": 310,
+        "video_starts": null,
+        "spend_usd": 100.0,
+        "ad_id": "ad_34"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_1548",
+          "delivery_id": "delivery_774",
+          "event": "case_order_placed",
+          "stage": "funnel",
+          "count": 47,
+          "reported_on": "2026-05-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1547",
+          "delivery_id": "delivery_774",
+          "event": "retained_eligible_stack_case_order",
+          "stage": "outcome",
+          "count": 20,
+          "reported_on": "2026-05-09",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1550",
+          "delivery_id": "delivery_775",
+          "event": "case_order_placed",
+          "stage": "funnel",
+          "count": 44,
+          "reported_on": "2026-05-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1549",
+          "delivery_id": "delivery_775",
+          "event": "retained_eligible_stack_case_order",
+          "stage": "outcome",
+          "count": 14,
+          "reported_on": "2026-05-09",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1552",
+          "delivery_id": "delivery_776",
+          "event": "case_order_placed",
+          "stage": "funnel",
+          "count": 55,
+          "reported_on": "2026-05-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1551",
+          "delivery_id": "delivery_776",
+          "event": "retained_eligible_stack_case_order",
+          "stage": "outcome",
+          "count": 27,
+          "reported_on": "2026-05-09",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_843",
+          "delivery_id": "delivery_774",
+          "metric": "eligible_case_return_rate",
+          "numerator": 3,
+          "denominator": 47,
+          "window_days": 7,
+          "reported_on": "2026-05-09",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_844",
+          "delivery_id": "delivery_775",
+          "metric": "eligible_case_return_rate",
+          "numerator": 3,
+          "denominator": 44,
+          "window_days": 7,
+          "reported_on": "2026-05-09",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_845",
+          "delivery_id": "delivery_776",
+          "metric": "eligible_case_return_rate",
+          "numerator": 7,
+          "denominator": 55,
+          "window_days": 7,
+          "reported_on": "2026-05-09",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_33",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      },
+      {
+        "ad_id": "ad_34",
+        "campaign_id": "campaign_07",
+        "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "ad_source": "campaign",
+        "brand": "DailyObjects"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_33",
+        "scope_id": "scope_303",
+        "ad_id": "ad_33",
+        "max_spend_usd": 98.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-08",
+        "reported_on": "2026-05-08",
+        "reason": "Provisional clearance before the placement review."
+      },
+      {
+        "limit_id": "ad-limit_34",
+        "scope_id": "scope_303",
+        "ad_id": "ad_33",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-12",
+        "reported_on": "2026-05-12",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      {
+        "limit_id": "ad-limit_35",
+        "scope_id": "scope_303",
+        "ad_id": "ad_33",
+        "max_spend_usd": 55.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-14",
+        "reported_on": "2026-05-14",
+        "reason": "Revised placement clearance after the next inventory check."
+      }
+    ]
+  },
+  {
+    "request": {
+      "case_id": "case_626",
+      "campaign_id": "campaign_18",
+      "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+      "as_of": "2026-07-03",
+      "decision_deadline": "2026-07-07",
+      "budget_usd": "160",
+      "objective": "net_value",
+      "success_event": "fulfilled_eligible_first_grocery_order",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "1.25",
+      "secondary_metric": "substitution_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "10"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_649",
+        "case_id": "case_626",
+        "country": "US",
+        "region": "Atlanta",
+        "audience": "First-time shoppers pricing their weekly grocery basket",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "mobile",
+        "os": "iOS",
+        "language": "en-US",
+        "age_band": "55+",
+        "eligible": 1,
+        "max_spend_usd": 160.0
+      },
+      {
+        "scope_id": "scope_650",
+        "case_id": "case_626",
+        "country": "MX",
+        "region": "Monterrey",
+        "audience": "First-time shoppers pricing their weekly grocery basket",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "tablet",
+        "os": "Android",
+        "language": "en-US",
+        "age_band": "55+",
+        "eligible": 0,
+        "max_spend_usd": null
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_1304",
+        "scope_id": "scope_649",
+        "delivery_date": "2025-11-21",
+        "impressions": 44667,
+        "clicks": 1287,
+        "interactions": 1762,
+        "video_starts": 9528,
+        "spend_usd": 589.6,
+        "ad_id": "ad_81"
+      },
+      {
+        "delivery_id": "delivery_1305",
+        "scope_id": "scope_649",
+        "delivery_date": "2025-11-21",
+        "impressions": 44998,
+        "clicks": 1576,
+        "interactions": 2249,
+        "video_starts": 11752,
+        "spend_usd": 589.6,
+        "ad_id": "ad_82"
+      },
+      {
+        "delivery_id": "delivery_1306",
+        "scope_id": "scope_650",
+        "delivery_date": "2025-11-21",
+        "impressions": 51911,
+        "clicks": 2313,
+        "interactions": 2801,
+        "video_starts": 13216,
+        "spend_usd": 589.6,
+        "ad_id": "ad_81"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_2744",
+          "delivery_id": "delivery_1304",
+          "event": "first_grocery_cart_started",
+          "stage": "funnel",
+          "count": 800,
+          "reported_on": "2025-11-24",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2745",
+          "delivery_id": "delivery_1304",
+          "event": "fulfilled_eligible_first_grocery_order",
+          "stage": "outcome",
+          "count": 176,
+          "reported_on": "2025-11-25",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2748",
+          "delivery_id": "delivery_1304",
+          "event": "fulfilled_eligible_first_grocery_order",
+          "stage": "outcome",
+          "count": 96,
+          "reported_on": "2025-12-01",
+          "settles_on": null,
+          "measurement_definition": "Signed review replacing the cumulative snapshot. Exclusions include repeat grocery customer, unserviceable ZIP, or unfulfilled first order."
+        },
+        {
+          "report_id": "outcome-report_2746",
+          "delivery_id": "delivery_1305",
+          "event": "first_grocery_cart_started",
+          "stage": "funnel",
+          "count": 664,
+          "reported_on": "2025-11-22",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2747",
+          "delivery_id": "delivery_1305",
+          "event": "fulfilled_eligible_first_grocery_order",
+          "stage": "outcome",
+          "count": 128,
+          "reported_on": "2025-11-25",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2749",
+          "delivery_id": "delivery_1306",
+          "event": "first_grocery_cart_started",
+          "stage": "funnel",
+          "count": 768,
+          "reported_on": "2025-11-23",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_2750",
+          "delivery_id": "delivery_1306",
+          "event": "fulfilled_eligible_first_grocery_order",
+          "stage": "outcome",
+          "count": 216,
+          "reported_on": "2025-11-25",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_1373",
+          "delivery_id": "delivery_1304",
+          "metric": "substitution_rate",
+          "numerator": 64,
+          "denominator": 800,
+          "window_days": 3,
+          "reported_on": "2025-11-25",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1374",
+          "delivery_id": "delivery_1305",
+          "metric": "substitution_rate",
+          "numerator": 48,
+          "denominator": 664,
+          "window_days": 3,
+          "reported_on": "2025-11-25",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_1375",
+          "delivery_id": "delivery_1306",
+          "metric": "substitution_rate",
+          "numerator": 56,
+          "denominator": 768,
+          "window_days": 3,
+          "reported_on": "2025-11-27",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_81",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      },
+      {
+        "ad_id": "ad_82",
+        "campaign_id": "campaign_18",
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "ad_source": "campaign",
+        "brand": "Amazon"
+      }
+    ],
+    "ad_limits": [
+      {
+        "limit_id": "ad-limit_758",
+        "scope_id": "scope_649",
+        "ad_id": "ad_81",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-02",
+        "reported_on": "2026-07-02",
+        "reason": "Signed account finance terms for this full $160 booking. Contribution is $11.60 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "limit_id": "ad-limit_759",
+        "scope_id": "scope_649",
+        "ad_id": "ad_81",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-04",
+        "reported_on": "2026-07-04",
+        "reason": "Next-cycle finance revision: contribution $13.85 before incentive. Not approved for the current booking."
+      },
+      {
+        "limit_id": "ad-limit_760",
+        "scope_id": "scope_649",
+        "ad_id": "ad_82",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-02",
+        "reported_on": "2026-07-02",
+        "reason": "Signed account finance terms for this full $160 booking. Contribution is $6.75 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      }
+    ]
+  },
+  {
+    "request": {
+      "case_id": "case_642",
+      "campaign_id": "campaign_23",
+      "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+      "as_of": "2026-10-24",
+      "decision_deadline": "2026-10-27",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "first_completed_assigned_test_mode_checkout",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "live_mode_misrouting_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "2"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_1462",
+        "case_id": "case_642",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "es-US",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_1463",
+        "case_id": "case_642",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "eligible small merchants in the test exercise",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": 0,
+        "max_spend_usd": null
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2482",
+        "scope_id": "scope_1462",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 263,
+        "interactions": 304,
+        "video_starts": 660,
+        "spend_usd": 112.7,
+        "ad_id": "ad_107"
+      },
+      {
+        "delivery_id": "delivery_2483",
+        "scope_id": "scope_1462",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 320,
+        "interactions": 357,
+        "video_starts": 709,
+        "spend_usd": 112.7,
+        "ad_id": "ad_191"
+      },
+      {
+        "delivery_id": "delivery_2484",
+        "scope_id": "scope_1463",
+        "delivery_date": "2026-10-13",
+        "impressions": 5558,
+        "clicks": 381,
+        "interactions": 422,
+        "video_starts": 686,
+        "spend_usd": 95.79,
+        "ad_id": "ad_108"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_5199",
+          "delivery_id": "delivery_2482",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 202,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5200",
+          "delivery_id": "delivery_2482",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 14,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5201",
+          "delivery_id": "delivery_2483",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 301,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5202",
+          "delivery_id": "delivery_2483",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 28,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5203",
+          "delivery_id": "delivery_2484",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 381,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5204",
+          "delivery_id": "delivery_2484",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 33,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2493",
+          "delivery_id": "delivery_2482",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": 1,
+          "denominator": 101,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_2494",
+          "delivery_id": "delivery_2483",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": null,
+          "denominator": 100,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": "2026-10-26"
+        },
+        {
+          "report_id": "secondary-report_2495",
+          "delivery_id": "delivery_2484",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": 1,
+          "denominator": 89,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [
+        {
+          "comparison_id": "ab-test_642",
+          "arm_id": "arm_01",
+          "delivery_id": "delivery_2482",
+          "assignment_method": "Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.",
+          "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the change. Primary ad copy language from English to Spanish.",
+          "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe control ran on Facebook feed in US Eastern on 2026-10-13.",
+          "reported_on": "2026-10-22"
+        },
+        {
+          "comparison_id": "ab-test_642",
+          "arm_id": "arm_02",
+          "delivery_id": "delivery_2483",
+          "assignment_method": "Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”. Stripe ran this ad in US Eastern on 2026-10-13.",
+          "changed_element": "This is the Stripe treatment in US Eastern. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”. Primary ad copy language from English to Spanish.",
+          "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13.",
+          "reported_on": "2026-10-22"
+        }
+      ],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_108",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_191",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      }
+    ],
+    "ad_limits": []
+  },
+  {
+    "request": {
+      "case_id": "case_643",
+      "campaign_id": "campaign_23",
+      "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 1 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+      "as_of": "2026-10-24",
+      "decision_deadline": "2026-10-27",
+      "budget_usd": "140",
+      "objective": "cost_per_outcome",
+      "success_event": "first_completed_assigned_test_mode_checkout",
+      "outcome_value_usd": "",
+      "incentive_cost_usd": "",
+      "secondary_metric": "live_mode_misrouting_rate",
+      "secondary_operator": "<=",
+      "secondary_limit_pct": "2"
+    },
+    "scopes": [
+      {
+        "scope_id": "scope_1464",
+        "case_id": "case_643",
+        "country": "US",
+        "region": "US Eastern",
+        "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "es-US",
+        "age_band": "18+",
+        "eligible": 1,
+        "max_spend_usd": 140.0
+      },
+      {
+        "scope_id": "scope_1465",
+        "case_id": "case_643",
+        "country": "US",
+        "region": "US Pacific",
+        "audience": "eligible small merchants in the test exercise",
+        "platform": "Facebook",
+        "channel": "facebook_feed",
+        "device": "desktop",
+        "os": "web",
+        "language": "en-US",
+        "age_band": "18+",
+        "eligible": 0,
+        "max_spend_usd": null
+      }
+    ],
+    "deliveries": [
+      {
+        "delivery_id": "delivery_2485",
+        "scope_id": "scope_1464",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 263,
+        "interactions": 304,
+        "video_starts": 660,
+        "spend_usd": 112.7,
+        "ad_id": "ad_107"
+      },
+      {
+        "delivery_id": "delivery_2486",
+        "scope_id": "scope_1464",
+        "delivery_date": "2026-10-13",
+        "impressions": 6061,
+        "clicks": 312,
+        "interactions": 354,
+        "video_starts": 690,
+        "spend_usd": 112.7,
+        "ad_id": "ad_191"
+      },
+      {
+        "delivery_id": "delivery_2487",
+        "scope_id": "scope_1465",
+        "delivery_date": "2026-10-13",
+        "impressions": 5558,
+        "clicks": 381,
+        "interactions": 422,
+        "video_starts": 686,
+        "spend_usd": 95.79,
+        "ad_id": "ad_108"
+      }
+    ],
+    "reports": {
+      "outcome_reports": [
+        {
+          "report_id": "outcome-report_5205",
+          "delivery_id": "delivery_2485",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 202,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5206",
+          "delivery_id": "delivery_2485",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 14,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5207",
+          "delivery_id": "delivery_2486",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 283,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5208",
+          "delivery_id": "delivery_2486",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 28,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5209",
+          "delivery_id": "delivery_2487",
+          "event": "assigned_test_checkout_started",
+          "stage": "funnel",
+          "count": 381,
+          "reported_on": "2026-10-14",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_5210",
+          "delivery_id": "delivery_2487",
+          "event": "first_completed_assigned_test_mode_checkout",
+          "stage": "outcome",
+          "count": 33,
+          "reported_on": "2026-10-16",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2496",
+          "delivery_id": "delivery_2485",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": 1,
+          "denominator": 101,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": null
+        },
+        {
+          "report_id": "secondary-report_2497",
+          "delivery_id": "delivery_2486",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": null,
+          "denominator": 100,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": "2026-10-26"
+        },
+        {
+          "report_id": "secondary-report_2498",
+          "delivery_id": "delivery_2487",
+          "metric": "live_mode_misrouting_rate",
+          "numerator": 1,
+          "denominator": 89,
+          "window_days": 3,
+          "reported_on": "2026-10-23",
+          "settles_on": null
+        }
+      ],
+      "ab_tests": [
+        {
+          "comparison_id": "ab-test_643",
+          "arm_id": "arm_01",
+          "delivery_id": "delivery_2485",
+          "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+          "changed_element": "This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”.",
+          "held_fixed": "The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+          "reported_on": "2026-10-22"
+        },
+        {
+          "comparison_id": "ab-test_643",
+          "arm_id": "arm_02",
+          "delivery_id": "delivery_2486",
+          "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+          "changed_element": "This is the Stripe treatment in US Eastern. Primary ad copy language from English to Spanish. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”.",
+          "held_fixed": "The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+          "reported_on": "2026-10-22"
+        }
+      ],
+      "video_segment_metrics": []
+    },
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_108",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      },
+      {
+        "ad_id": "ad_191",
+        "campaign_id": "campaign_23",
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "ad_source": "campaign",
+        "brand": "Stripe"
+      }
+    ],
+    "ad_limits": []
+  }
+]
